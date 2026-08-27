@@ -1,2 +1,8 @@
-console.log("Node Microservice Maker");
-console.log("CLI is working!");
+import projectNamePrompt from "./prompts/project-name"
+
+async function main() {
+    const projectName = await projectNamePrompt();
+    console.log("Project name:", projectName);
+}
+
+main();
