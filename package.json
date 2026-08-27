@@ -1,0 +1,22 @@
+{
+  "name": "node-microservice-maker",
+  "version": "0.1.0",
+  "description": "CLI for generating Node.js microservices",
+  "bin": {
+    "nmm": "./dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.4.0",
+    "tsx": "^4.23.5",
+    "typescript": "^7.0.2"
+  }
+}
