@@ -3,7 +3,7 @@ import path from "path";
 import fs from "fs";
 
 
-const projectName = async()=>{
+const projectNamePrompt = async()=>{
     let projectName = "";
 
     const projectNameInput = await input({
@@ -49,7 +49,7 @@ const projectName = async()=>{
         }
     }
 
-    return projectName;
+    return {projectName, projectNameInput};
 }
 
-export default projectName;
+export default projectNamePrompt;
