@@ -31,11 +31,7 @@ async function main() {
         fs.mkdirSync(servicesMangerFolderPath);
     }
 
-    const rootSrcFolderPath = path.join(projectRoot, "src");
-    if(!fs.existsSync(rootSrcFolderPath)) {
-        fs.mkdirSync(rootSrcFolderPath);
-    }
-
+    
     const gatwayFolderPath = path.join(servicesFolderPath, "gateway");
     if(!fs.existsSync(gatwayFolderPath)) {
         fs.mkdirSync(gatwayFolderPath);

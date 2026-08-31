@@ -1,0 +1,6 @@
+[
+    {
+      "serviceName": "gateway",
+      "port": 3000
+    }
+]
